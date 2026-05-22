@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Özlem İçin Dua ve Hatıra</title>
+  <meta
+    name="description"
+    content="Özlem adına hazırlanmış, dua ve Kur'an okumaya ayrılmış zarif bir anma sayfası."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero__veil"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Rahmetle anıyoruz</p>
+        <h1>Özlem İçin Bir Dua Sayfası</h1>
+        <p class="hero__lead">
+          Bu sayfa, Özlem'in güzel hatırasına hürmetle hazırlandı. Okunan her ayet,
+          edilen her dua ve edilen her iyi niyet; Allah'ın izniyle ruhuna hediye olsun.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#okuma-alani">Kur'an Okumaya Başla</a>
+          <a class="button button--ghost" href="#dua">Dua Metnine Git</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel panel--audio" aria-labelledby="ses-basligi">
+        <div class="audio-layout">
+          <div>
+            <p class="section-tag">Sesli Tilavet</p>
+            <h2 id="ses-basligi">Site açıldığında Kur'an tilaveti başlasın</h2>
+            <p>
+              Bu bölümde Fatiha, İhlas, Felak ve Nas sureleri sesli olarak sırayla oynatılır.
+              Tarayıcı izin verirse ziyaret açılır açılmaz başlar; vermezse aşağıdaki düğme ile hemen başlatabilirsiniz.
+            </p>
+          </div>
+          <div class="audio-card">
+            <div class="audio-card__head">
+              <div>
+                <span class="progress-card__label">Şimdi çalan</span>
+                <strong id="nowPlaying">Hazırlanıyor...</strong>
+              </div>
+              <button class="button button--secondary" id="playRecitation" type="button">Tilaveti Başlat</button>
+            </div>
+            <audio id="quranAudio" controls preload="auto"></audio>
+            <p class="audio-note" id="audioNotice">
+              Otomatik başlatma desteklenmezse bir kez dokunmanız yeterlidir.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--intro" aria-labelledby="niyet-basligi">
+        <div class="panel__grid">
+          <div>
+            <p class="section-tag">Niyet</p>
+            <h2 id="niyet-basligi">Özlem'in ruhuna hediye edilmek üzere</h2>
+            <p>
+              Bugün burada toplanan kalpler; sevgi, sadakat ve rahmet duygusuyla bir araya geliyor.
+              Okuyacağınız sureleri ve duaları Özlem'in ruhuna bağışlamak üzere niyet edebilirsiniz.
+            </p>
+          </div>
+          <aside class="niyet-card">
+            <h3>Niyet Cümlesi</h3>
+            <p>
+              "Allah'ım, okuyacağım ayetlerin ve edeceğim duaların sevabını Özlem'in ruhuna
+              hediye ediyorum. Mekânını cennet, makamını âli eyle."
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="panel panel--soft" aria-labelledby="okuma-basligi">
+        <div class="section-head">
+          <p class="section-tag">Okuma Alanı</p>
+          <h2 id="okuma-basligi">Kısa sureler ve dua ayetleri</h2>
+          <p>
+            Aşağıdaki bölümlerden okuyabilir, tamamladıkça işaretleyebilir ve bu ziyareti
+            huzurlu bir anma anına dönüştürebilirsiniz.
+          </p>
+        </div>
+
+        <div class="progress-card">
+          <div>
+            <span class="progress-card__label">Tamamlanan bölüm</span>
+            <strong id="progressCount">0 / 5</strong>
+          </div>
+          <button class="button button--secondary" id="resetProgress" type="button">İşaretleri Temizle</button>
+        </div>
+
+        <div class="reading-list" id="okuma-alani">
+          <article class="reading-card" data-reading-card>
+            <div class="reading-card__top">
+              <div>
+                <p class="reading-card__tag">Sure 1</p>
+                <h3>Fatiha Suresi</h3>
+              </div>
+              <button class="mark-button" type="button" data-reading-id="fatiha">Okudum</button>
+            </div>
+            <p class="arabic" lang="ar" dir="rtl">
+              Bismillahirrahmanirrahim. Elhamdu lillahi rabbil alemin. Errahmanirrahim.
+              Maliki yevmiddin. Iyyake na'budu ve iyyake nestein. Ihdinessiratal mustakim.
+              Siratallezine en'amte aleyhim gayril magdubi aleyhim ve led dallin.
+            </p>
+            <p class="meal">
+              Rahman ve Rahim olan Allah'ın adıyla. Hamd, âlemlerin Rabbi olan Allah'adır...
+            </p>
+          </article>
+
+          <article class="reading-card" data-reading-card>
+            <div class="reading-card__top">
+              <div>
+                <p class="reading-card__tag">Sure 112</p>
+                <h3>Ihlas Suresi</h3>
+              </div>
+              <button class="mark-button" type="button" data-reading-id="ihlas">Okudum</button>
+            </div>
+            <p class="arabic" lang="ar" dir="rtl">
+              Kul huvallahu ehad. Allahus samed. Lem yelid ve lem yuled.
+              Ve lem yekun lehu kufuven ehad.
+            </p>
+            <p class="meal">
+              De ki: O Allah birdir. Allah sameddir. Doğurmamıştır, doğurulmamıştır.
+              Hiçbir şey O'nun dengi değildir.
+            </p>
+          </article>
+
+          <article class="reading-card" data-reading-card>
+            <div class="reading-card__top">
+              <div>
+                <p class="reading-card__tag">Sure 113</p>
+                <h3>Felak Suresi</h3>
+              </div>
+              <button class="mark-button" type="button" data-reading-id="felak">Okudum</button>
+            </div>
+            <p class="arabic" lang="ar" dir="rtl">
+              Kul euzü birabbil felak. Min serri ma halak. Ve min serri gasikin iza vekab.
+              Ve min serrin neffasati fil ukad. Ve min serri hasidin iza hased.
+            </p>
+            <p class="meal">
+              De ki: Yarattığı şeylerin şerrinden, karanlığı çöktüğünde gecenin şerrinden,
+              düğümlere üfleyenlerin şerrinden ve haset ettiğinde hasetçinin şerrinden,
+              sabahın Rabbine sığınırım.
+            </p>
+          </article>
+
+          <article class="reading-card" data-reading-card>
+            <div class="reading-card__top">
+              <div>
+                <p class="reading-card__tag">Sure 114</p>
+                <h3>Nas Suresi</h3>
+              </div>
+              <button class="mark-button" type="button" data-reading-id="nas">Okudum</button>
+            </div>
+            <p class="arabic" lang="ar" dir="rtl">
+              Kul euzü birabbin nas. Melikin nas. Ilahin nas. Min serril vesvasil hannas.
+              Ellezî yuvesvisu fi sudurinnas. Minel cinneti vennas.
+            </p>
+            <p class="meal">
+              De ki: İnsanların Rabbine, insanların Hükümdarına, insanların İlahına
+              sığınırım; o sinsi vesvesecinin şerrinden.
+            </p>
+          </article>
+
+          <article class="reading-card" data-reading-card>
+            <div class="reading-card__top">
+              <div>
+                <p class="reading-card__tag">Dua Ayeti</p>
+                <h3>Ayetel Kursi</h3>
+              </div>
+              <button class="mark-button" type="button" data-reading-id="ayetel-kursi">Okudum</button>
+            </div>
+            <p class="arabic" lang="ar" dir="rtl">
+              Allahu la ilahe illa huvel hayyul kayyum. La te'huzuhu sinetun ve la nevm...
+            </p>
+            <p class="meal">
+              Allah, kendisinden başka ilah olmayandır; diridir, kayyumdur.
+              O'nu ne uyuklama tutar ne uyku.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel panel--dua" id="dua" aria-labelledby="dua-basligi">
+        <div class="section-head">
+          <p class="section-tag">Dua</p>
+          <h2 id="dua-basligi">Özlem için rahmet duası</h2>
+        </div>
+        <div class="dua-layout">
+          <div class="dua-card">
+            <p>
+              Allah'ım, Özlem'e rahmetinle muamele eyle. Kabrini nurla doldur,
+              mekânını genişlet, günahlarını affeyle. Ardında kalan sevdiklerine sabır,
+              kalplerine huzur ver. Onu merhametinle kuşat ve cennetinde güzel bir makam nasip eyle.
+            </p>
+          </div>
+          <div class="reflection-card">
+            <h3>Hatırlamak da bir duadır</h3>
+            <p>
+              Bazen bir Fatiha, bazen bir göz yaşı, bazen de sessizce edilen bir amin...
+              Hepsi sevginin en zarif dilidir.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--closing" aria-labelledby="kapanis-basligi">
+        <p class="section-tag">Hatıra</p>
+        <h2 id="kapanis-basligi">Sevgi baki, dua emanettir</h2>
+        <p>
+          Bu sayfa, Özlem'in aziz hatırasına saygıyla hazırlandı. Burada okunan her sure ve
+          edilen her dua, sevgiyle hatırlamanın sessiz bir izidir.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
